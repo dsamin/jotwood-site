@@ -1,0 +1,23 @@
+/* Jotwood support site: a paper index card on the walnut desk (the app's DESIGN.md tokens).
+   Ink on paper 11.99:1, muted ink 6.6:1, moss links 7.4:1. */
+@font-face { font-family: "Caveat"; src: url("Caveat.ttf") format("truetype"); font-display: swap; }
+:root { --walnut: #3B2A20; --walnut-dark: #2A1D15; --paper: #F2EDE0; --ink: #292D27; --muted: #535447; --rule: #C9C2AA; --moss: #3D5143; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(120% 80% at 50% 0%, var(--walnut) 0%, var(--walnut-dark) 100%) fixed;
+  color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Avenir Next", "Segoe UI", sans-serif; }
+.sheet { max-width: 720px; margin: 40px auto; padding: 48px 56px 56px; background: var(--paper); border-radius: 6px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .4); }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+header img { width: 72px; height: 72px; border-radius: 16px; }
+h1, h2 { font-family: "Caveat", "Bradley Hand", cursive; font-weight: 700; line-height: 1.15; }
+h1 { font-size: 44px; margin: 0; }
+h2 { font-size: 32px; margin: 32px 0 6px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.tag { color: var(--muted); margin: 2px 0 0; }
+a { color: var(--moss); text-underline-offset: 2px; }
+nav { margin-top: 36px; padding-top: 18px; border-top: 1px dashed var(--rule); font-size: 15px; color: var(--muted); }
+dt { font-weight: 600; margin-top: 14px; }
+dd { margin: 4px 0 0; }
+@media (max-width: 640px) {
+  .sheet { margin: 0; border-radius: 0; padding: 32px 22px 40px; min-height: 100vh; }
+  h1 { font-size: 38px; }
+}
